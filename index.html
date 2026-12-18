@@ -1,15 +1,3 @@
-Ketemu! Di GitHub kamu, nama filenya ternyata **`testi-1.jpg.png`** dan **`testi-2.jpg.png`** (ekstensinya dobel `.jpg.png`, bukan `.jpg` dan bukan `.jpg.jpg`). Itu sebabnya di `index.html` sebelumnya masih 404.
-
-### Langkah Singkat
-
-1. Ganti `index.html` di repo `fajrulhusna-pg/lp-strategi-jago-ngobrol` dengan kode di bawah ini (sudah mengarah langsung ke `./testi-1.jpg.png` dan `./testi-2.jpg.png` + *fallback* cadangan).
-
-
-2. Tunggu *auto-deploy* Cloudflare Pages selesai, lalu buka `[https://lp-strategi-jago-ngobrol.pages.dev/testi-1.jpg.png](https://lp-strategi-jago-ngobrol.pages.dev/testi-1.jpg.png)` dan `[https://lp-strategi-jago-ngobrol.pages.dev/testi-2.jpg.png](https://lp-strategi-jago-ngobrol.pages.dev/testi-2.jpg.png)` sebelum *hard refresh* (`Ctrl + Shift + R`) di halaman utama.
-
-
-
-```html
 <!DOCTYPE html>
 <html lang="id" class="scroll-smooth">
 <head>
@@ -178,7 +166,7 @@ Ketemu! Di GitHub kamu, nama filenya ternyata **`testi-1.jpg.png`** dan **`testi
         <figure class="bg-slate-950 border border-slate-800 rounded-2xl overflow-hidden">
           <img
             data-candidates="./testi-1.jpg.png,./testi-1.jpg,./testi-1.jpg.jpg,./assets/testi-1.jpg"
-            src="./testi-1.jpg.png?v=9"
+            src="./testi-1.jpg.png?v=10"
             alt="Testimoni WhatsApp Bro Amri — mulai lancar ngobrol dan cari topik"
             loading="lazy"
             onerror="tryNextCandidate(this)"
@@ -192,7 +180,7 @@ Ketemu! Di GitHub kamu, nama filenya ternyata **`testi-1.jpg.png`** dan **`testi
         <figure class="bg-slate-950 border border-slate-800 rounded-2xl overflow-hidden">
           <img
             data-candidates="./testi-2.jpg.png,./testi-2.jpg,./testi-2.jpg.jpg,./assets/testi-2.jpg"
-            src="./testi-2.jpg.png?v=9"
+            src="./testi-2.jpg.png?v=10"
             alt="Testimoni WhatsApp Sjn Dimas Aditya Setiawan — keterima interview dan pitching tanpa minder"
             loading="lazy"
             onerror="tryNextCandidate(this)"
@@ -225,7 +213,7 @@ Ketemu! Di GitHub kamu, nama filenya ternyata **`testi-1.jpg.png`** dan **`testi
         <div class="my-7 flex justify-center">
           <img
             data-candidates="./1786929861447-1750547534894-1743767814.png.webp,./assets/ebook-cover.webp"
-            src="./1786929861447-1750547534894-1743767814.png.webp?v=9"
+            src="./1786929861447-1750547534894-1743767814.png.webp?v=10"
             alt="Cover Ebook Strategi Jago Ngobrol — Kael Sahlawani"
             loading="lazy"
             onerror="tryNextCandidate(this)"
@@ -335,18 +323,17 @@ Ketemu! Di GitHub kamu, nama filenya ternyata **`testi-1.jpg.png`** dan **`testi
       let idx = Number(imgEl.dataset.candIdx || 0) + 1;
       if (idx < candidates.length) {
         imgEl.dataset.candIdx = String(idx);
-        imgEl.src = `${candidates[idx]}?v=9`;
+        imgEl.src = `${candidates[idx]}?v=10`;
         return;
       }
       if (imgEl.dataset.fallbackApplied) return;
       imgEl.dataset.fallbackApplied = '1';
       const box = document.createElement('div');
       box.className = 'p-6 text-center text-xs text-amber-300 bg-slate-900/90 border-b border-slate-800';
-      box.textContent = 'Gambar belum ditemukan di repo. Pastikan testi-1.jpg.png dan testi-2.jpg.png sudah di-commit di root.';
+      box.textContent = 'Gambar belum ditemukan di repo.';
       imgEl.replaceWith(box);
     }
 
-    // Countdown evergreen 6 jam per pengunjung (reset otomatis di localStorage)
     (function initCountdown() {
       const key = 'sjn_countdown_deadline';
       const durationMs = 6 * 60 * 60 * 1000;
@@ -401,5 +388,3 @@ Ketemu! Di GitHub kamu, nama filenya ternyata **`testi-1.jpg.png`** dan **`testi
   </script>
 </body>
 </html>
-
-```
