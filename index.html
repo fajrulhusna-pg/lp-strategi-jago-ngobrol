@@ -165,27 +165,29 @@
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
         <figure class="bg-slate-950 border border-slate-800 rounded-2xl overflow-hidden">
           <img
-            src="./1786929842206-Simple-Login-Page-Mobile-Prototype-29.png.jpg?v=4"
+            data-candidates="./1786929842206-Simple-Login-Page-Mobile-Prototype-29.png.webp,./1786929842206-Simple-Login-Page-Mobile-Prototype-29.png.jpg,./assets/testimoni-amri.jpg"
+            src="./1786929842206-Simple-Login-Page-Mobile-Prototype-29.png.webp?v=6"
             alt="Testimoni WhatsApp Bro Amri — mulai lancar ngobrol dan cari topik"
             loading="lazy"
-            onerror="handleImgError(this, '1786929842206-Simple-Login-Page-Mobile-Prototype-29.png.jpg')"
+            onerror="tryNextCandidate(this)"
             class="w-full h-auto object-cover"
           />
           <figcaption class="p-4 text-xs sm:text-sm text-slate-300 border-t border-slate-800">
-            <strong class="text-amber-300">Bro Amri:</strong> Mulai lancar buat ngobrol sama orang dan sangat membantu untuk yang susah cari topik.
+            <strong class="text-amber-300">Bro Amri:</strong> Mulai lancar buat ngobrol sama orang dan sangat membantu untuk yang susah cari topik[cite: 17].
           </figcaption>
         </figure>
 
         <figure class="bg-slate-950 border border-slate-800 rounded-2xl overflow-hidden">
           <img
-            src="./1786929852270-1750830623812-Screenshot_20250625-124647.png.jpg?v=4"
+            data-candidates="./1786929852270-1750830623812-Screenshot_20250625-124647.png.webp,./1786929852270-1750830623812-Screenshot_20250625-124647.png.jpg,./assets/testimoni-dimas.jpg"
+            src="./1786929852270-1750830623812-Screenshot_20250625-124647.png.webp?v=6"
             alt="Testimoni WhatsApp Sjn Dimas Aditya Setiawan — keterima interview dan pitching tanpa minder"
             loading="lazy"
-            onerror="handleImgError(this, '1786929852270-1750830623812-Screenshot_20250625-124647.png.jpg')"
+            onerror="tryNextCandidate(this)"
             class="w-full h-auto object-cover"
           />
           <figcaption class="p-4 text-xs sm:text-sm text-slate-300 border-t border-slate-800">
-            <strong class="text-amber-300">Sjn Dimas Aditya Setiawan:</strong> Keterima interview di perusahaan marketing &amp; bisa pitching ke customer tanpa minder.
+            <strong class="text-amber-300">Sjn Dimas Aditya Setiawan:</strong> Keterima interview di perusahaan marketing &amp; bisa pitching ke customer tanpa minder[cite: 18].
           </figcaption>
         </figure>
       </div>
@@ -210,10 +212,11 @@
         <!-- Mockup Gambar Produk E-Book -->
         <div class="my-7 flex justify-center">
           <img
-            src="./1786929861447-1750547534894-1743767814.png.webp?v=4"
+            data-candidates="./1786929861447-1750547534894-1743767814.png.webp,./assets/ebook-cover.webp"
+            src="./1786929861447-1750547534894-1743767814.png.webp?v=6"
             alt="Cover Ebook Strategi Jago Ngobrol — Kael Sahlawani"
             loading="lazy"
-            onerror="handleImgError(this, '1786929861447-1750547534894-1743767814.png.webp')"
+            onerror="tryNextCandidate(this)"
             class="w-56 sm:w-64 h-auto rounded-2xl shadow-xl border border-stone-200 bg-white p-2"
           />
         </div>
@@ -315,12 +318,19 @@
 
     const CHECKOUT_URL = 'https://diamondsystem.myscalev.com/strategi-jago-ngobrol';
 
-    function handleImgError(imgEl, expectedPath) {
+    function tryNextCandidate(imgEl) {
+      const candidates = (imgEl.dataset.candidates || '').split(',').map(s => s.trim()).filter(Boolean);
+      let idx = Number(imgEl.dataset.candIdx || 0) + 1;
+      if (idx < candidates.length) {
+        imgEl.dataset.candIdx = String(idx);
+        imgEl.src = `${candidates[idx]}?v=6`;
+        return;
+      }
       if (imgEl.dataset.fallbackApplied) return;
       imgEl.dataset.fallbackApplied = '1';
       const box = document.createElement('div');
       box.className = 'p-6 text-center text-xs text-amber-300 bg-slate-900/90 border-b border-slate-800';
-      box.textContent = `Gambar belum ditemukan di repo: ${expectedPath}.`;
+      box.textContent = `Gambar testimoni tidak ditemukan di root repo. Cek nama file persisnya di GitHub.`;
       imgEl.replaceWith(box);
     }
 
