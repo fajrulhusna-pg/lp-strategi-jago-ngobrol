@@ -153,16 +153,16 @@
           Ini bukti kalo metode ini membuat saya yang dulunya gak percaya diri gak jago ngobrol bisa menjadi pembicara muda dan aktif diranah sosial manapun
         </p>
 
-        <!-- 2 Foto Bukti Pembicara & Aktivitas Sosial -->
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <!-- 2 Foto Bukti Pembicara & Aktivitas Sosial (Tanpa Crop) -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 items-start">
           <figure class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden">
             <img
               data-candidates="./1786929824450-IMG_2315-1536x1152.jpg.webp,./assets/bukti-1.webp"
-              src="./1786929824450-IMG_2315-1536x1152.jpg.webp?v=11"
+              src="./1786929824450-IMG_2315-1536x1152.jpg.webp?v=12"
               alt="Kael Sahlawani berbicara di depan audiens acara YOTers"
               loading="lazy"
               onerror="tryNextCandidate(this)"
-              class="w-full h-64 object-cover"
+              class="w-full h-auto object-contain bg-slate-950"
             />
             <figcaption class="p-3.5 text-xs text-slate-300 border-t border-slate-800">
               Berbagi materi &amp; memandu audiens secara langsung di panggung.
@@ -172,11 +172,11 @@
           <figure class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden">
             <img
               data-candidates="./1786929833329-Simple-Login-Page-Mobile-Prototype-88.png.webp,./assets/bukti-2.webp"
-              src="./1786929833329-Simple-Login-Page-Mobile-Prototype-88.png.webp?v=11"
+              src="./1786929833329-Simple-Login-Page-Mobile-Prototype-88.png.webp?v=12"
               alt="Dokumentasi pembicara kampus dan jejaring sosial Kael Sahlawani"
               loading="lazy"
               onerror="tryNextCandidate(this)"
-              class="w-full h-64 object-cover"
+              class="w-full h-auto object-contain bg-slate-950"
             />
             <figcaption class="p-3.5 text-xs text-slate-300 border-t border-slate-800">
               Aktif mengisi sesi kewirausahaan kampus dan berjejaring di ranah sosial.
@@ -193,15 +193,15 @@
       </div>
 
       <!-- 2 Screenshot Testimoni WhatsApp -->
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-start">
         <figure class="bg-slate-950 border border-slate-800 rounded-2xl overflow-hidden">
           <img
             data-candidates="./testi-1.jpg.png,./testi-1.jpg,./testi-1.jpg.jpg,./assets/testi-1.jpg"
-            src="./testi-1.jpg.png?v=11"
+            src="./testi-1.jpg.png?v=12"
             alt="Testimoni WhatsApp Bro Amri — mulai lancar ngobrol dan cari topik"
             loading="lazy"
             onerror="tryNextCandidate(this)"
-            class="w-full h-auto object-cover"
+            class="w-full h-auto object-contain"
           />
           <figcaption class="p-4 text-xs sm:text-sm text-slate-300 border-t border-slate-800">
             <strong class="text-amber-300">Bro Amri:</strong> Mulai lancar buat ngobrol sama orang dan sangat membantu untuk yang susah cari topik.
@@ -211,11 +211,11 @@
         <figure class="bg-slate-950 border border-slate-800 rounded-2xl overflow-hidden">
           <img
             data-candidates="./testi-2.jpg.png,./testi-2.jpg,./testi-2.jpg.jpg,./assets/testi-2.jpg"
-            src="./testi-2.jpg.png?v=11"
+            src="./testi-2.jpg.png?v=12"
             alt="Testimoni WhatsApp Sjn Dimas Aditya Setiawan — keterima interview dan pitching tanpa minder"
             loading="lazy"
             onerror="tryNextCandidate(this)"
-            class="w-full h-auto object-cover"
+            class="w-full h-auto object-contain"
           />
           <figcaption class="p-4 text-xs sm:text-sm text-slate-300 border-t border-slate-800">
             <strong class="text-amber-300">Sjn Dimas Aditya Setiawan:</strong> Keterima interview di perusahaan marketing &amp; bisa pitching ke customer tanpa minder.
@@ -244,11 +244,11 @@
         <div class="my-7 flex justify-center">
           <img
             data-candidates="./1786929861447-1750547534894-1743767814.png.webp,./assets/ebook-cover.webp"
-            src="./1786929861447-1750547534894-1743767814.png.webp?v=11"
+            src="./1786929861447-1750547534894-1743767814.png.webp?v=12"
             alt="Cover Ebook Strategi Jago Ngobrol — Kael Sahlawani"
             loading="lazy"
             onerror="tryNextCandidate(this)"
-            class="w-56 sm:w-64 h-auto rounded-2xl shadow-xl border border-stone-200 bg-white p-2"
+            class="w-56 sm:w-64 h-auto object-contain rounded-2xl shadow-xl border border-stone-200 bg-white p-2"
           />
         </div>
 
@@ -354,7 +354,7 @@
       let idx = Number(imgEl.dataset.candIdx || 0) + 1;
       if (idx < candidates.length) {
         imgEl.dataset.candIdx = String(idx);
-        imgEl.src = `${candidates[idx]}?v=11`;
+        imgEl.src = `${candidates[idx]}?v=12`;
         return;
       }
       if (imgEl.dataset.fallbackApplied) return;
