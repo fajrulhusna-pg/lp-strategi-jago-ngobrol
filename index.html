@@ -57,4 +57,325 @@
       <nav class="hidden md:flex items-center gap-6 text-xs font-semibold text-slate-300">
         <a href="#masalah" class="hover:text-amber-300 transition">Masalah</a>
         <a href="#hasil" class="hover:text-amber-300 transition">Hasil</a>
-        <a
+        <a href="#testimoni" class="hover:text-amber-300 transition">Testimoni</a>
+        <a href="#paket" class="hover:text-amber-300 transition">Paket &amp; Bonus</a>
+      </nav>
+
+      <button
+        type="button"
+        onclick="triggerAddToCart('Navbar CTA')"
+        class="bg-amber-400 hover:bg-amber-300 text-slate-950 text-xs sm:text-sm font-extrabold px-4 py-2.5 rounded-xl transition cursor-pointer shrink-0">
+        Order langsung disini
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO (DARK) -->
+  <section class="bg-slate-950 text-white py-16 sm:py-24 border-b border-slate-800">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center">
+      <p class="inline-block text-xs font-bold uppercase tracking-widest text-amber-400 bg-amber-400/10 border border-amber-400/25 px-3.5 py-1.5 rounded-full mb-6">
+        Kael Sahlawani &bull; Diamond System
+      </p>
+
+      <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight mb-6">
+        Apa kamu mau jago ngobrol/komunikasi tanpa khawatir kehabisan topik dan overthinking lagi?
+      </h1>
+
+      <p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto mb-8">
+        Ebook berisi 200 halaman lebih dan 15 Video secara praktis to the point &mdash; <span class="text-amber-300 font-semibold">RP 99.000</span> (dari Rp 399.000).
+      </p>
+
+      <button
+        type="button"
+        onclick="triggerAddToCart('Hero CTA')"
+        class="w-full sm:w-auto bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold text-sm sm:text-base px-8 py-4 rounded-2xl shadow-lg shadow-amber-400/20 transition cursor-pointer">
+        Order langsung disini
+      </button>
+    </div>
+  </section>
+
+  <!-- MASALAH (LIGHT) -->
+  <section id="masalah" class="py-16 sm:py-20 bg-stone-50 border-b border-stone-200">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6">
+      <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mb-3">
+        Masalah yang Sering Dialami
+      </h2>
+      <p class="text-slate-600 font-medium mb-6">
+        Masalah yang sering saya dengar para pria dan wanita:
+      </p>
+
+      <ul class="space-y-3 bg-white border border-stone-200 rounded-2xl p-6 sm:p-8 shadow-sm text-slate-800 text-sm sm:text-base">
+        <li class="flex items-start gap-3"><span class="text-amber-600 font-bold">&bull;</span><span>Bingung ngobrolin apa dengan teman, dosen, bos, orang baru, atau pasangan</span></li>
+        <li class="flex items-start gap-3"><span class="text-amber-600 font-bold">&bull;</span><span>Takut salah ngomong ketika mengeluarkan ide atau diskusi</span></li>
+        <li class="flex items-start gap-3"><span class="text-amber-600 font-bold">&bull;</span><span>Tidak bisa menciptakan kesan yang mendalam lewat komunikasi</span></li>
+        <li class="flex items-start gap-3"><span class="text-amber-600 font-bold">&bull;</span><span>Tidak bisa memberikan pengaruh lewat komunikasi</span></li>
+        <li class="flex items-start gap-3"><span class="text-amber-600 font-bold">&bull;</span><span>Tidak percaya diri ketika presentasi atau di depan banyak orang</span></li>
+        <li class="flex items-start gap-3"><span class="text-amber-600 font-bold">&bull;</span><span>Gemetaran gak jelas ketika berbicara</span></li>
+        <li class="flex items-start gap-3"><span class="text-amber-600 font-bold">&bull;</span><span>Sulit nyambung kalau diajak ngobrol</span></li>
+        <li class="flex items-start gap-3"><span class="text-amber-600 font-bold">&bull;</span><span>Tidak dihargai oleh orang lain</span></li>
+        <li class="flex items-start gap-3"><span class="text-amber-600 font-bold">&bull;</span><span>Skill komunikasi jelek</span></li>
+      </ul>
+
+      <p class="mt-7 text-slate-900 font-bold text-base sm:text-lg leading-relaxed">
+        Okay, kalau kamu emang bener-bener pengen tahu caranya jago ngobrol tanpa khawatir kehabisan topik dan overthinking lagi.
+      </p>
+    </div>
+  </section>
+
+  <!-- HASIL (LIGHT) -->
+  <section id="hasil" class="py-16 sm:py-20 bg-white border-b border-stone-200">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6">
+      <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mb-6">
+        Hasil yang Bisa Didapatkan
+      </h2>
+
+      <ul class="space-y-3 bg-stone-50 border border-stone-200 rounded-2xl p-6 sm:p-8 text-slate-800 text-sm sm:text-base">
+        <li class="flex items-start gap-3"><span class="text-emerald-600 font-extrabold">&#10003;</span><span>Lancar ngobrol dengan teman, bos, dosen, pasangan maupun orang baru tanpa khawatir kehabisan topik</span></li>
+        <li class="flex items-start gap-3"><span class="text-emerald-600 font-extrabold">&#10003;</span><span>Bisa menciptakan kesan yang mendalam hanya lewat komunikasi/ngobrol</span></li>
+        <li class="flex items-start gap-3"><span class="text-emerald-600 font-extrabold">&#10003;</span><span>Berani menyampaikan ide dan diskusi</span></li>
+        <li class="flex items-start gap-3"><span class="text-emerald-600 font-extrabold">&#10003;</span><span>Bisa mengendalikan diri dalam obrolan</span></li>
+        <li class="flex items-start gap-3"><span class="text-emerald-600 font-extrabold">&#10003;</span><span>Mengurangi overthinking ketika lagi bersosial</span></li>
+        <li class="flex items-start gap-3"><span class="text-emerald-600 font-extrabold">&#10003;</span><span>Jago kenalan di manapun dan kapan pun</span></li>
+        <li class="flex items-start gap-3"><span class="text-emerald-600 font-extrabold">&#10003;</span><span>Bisa menyesuaikan dengan lawan bicara sehingga jadi nyambung obrolannya</span></li>
+        <li class="flex items-start gap-3"><span class="text-emerald-600 font-extrabold">&#10003;</span><span>Berani berbicara ketika presentasi atau di depan banyak orang</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- BUKTI & TESTIMONI (DARK) -->
+  <section id="testimoni" class="py-16 sm:py-20 bg-slate-900 text-white border-b border-slate-800">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6">
+      <div class="bg-slate-950 border border-slate-800 rounded-3xl p-6 sm:p-10 mb-10">
+        <span class="inline-block text-xs font-extrabold uppercase tracking-widest text-amber-400 mb-3">
+          COBA LIHAT INI
+        </span>
+        <p class="text-lg sm:text-2xl font-bold text-white leading-snug">
+          Ini bukti kalo metode ini membuat saya yang dulunya gak percaya diri gak jago ngobrol bisa menjadi pembicara muda dan aktif diranah sosial manapun
+        </p>
+      </div>
+
+      <div class="mb-6">
+        <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight">Testimoni</h2>
+        <p class="text-slate-300 text-sm sm:text-base mt-1">
+          Ini Hasil, Testimoni Pemesan setelah mempratekkan isi ilmu metode saya ini..
+        </p>
+      </div>
+
+      <!-- 2 Screenshot Testimoni WhatsApp -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <figure class="bg-slate-950 border border-slate-800 rounded-2xl overflow-hidden">
+          <img
+            src="assets/testimoni-amri.jpg?v=3"
+            alt="Testimoni WhatsApp Bro Amri — mulai lancar ngobrol dan cari topik"
+            loading="lazy"
+            onerror="handleImgError(this, 'assets/testimoni-amri.jpg')"
+            class="w-full h-auto object-cover"
+          />
+          <figcaption class="p-4 text-xs sm:text-sm text-slate-300 border-t border-slate-800">
+            <strong class="text-amber-300">Bro Amri:</strong> Mulai lancar buat ngobrol sama orang dan sangat membantu untuk yang susah cari topik[cite: 12].
+          </figcaption>
+        </figure>
+
+        <figure class="bg-slate-950 border border-slate-800 rounded-2xl overflow-hidden">
+          <img
+            src="assets/testimoni-dimas.jpg?v=3"
+            alt="Testimoni WhatsApp Sjn Dimas Aditya Setiawan — keterima interview dan pitching tanpa minder"
+            loading="lazy"
+            onerror="handleImgError(this, 'assets/testimoni-dimas.jpg')"
+            class="w-full h-auto object-cover"
+          />
+          <figcaption class="p-4 text-xs sm:text-sm text-slate-300 border-t border-slate-800">
+            <strong class="text-amber-300">Sjn Dimas Aditya Setiawan:</strong> Keterima interview di perusahaan marketing &amp; bisa pitching ke customer tanpa minder[cite: 13].
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUK, BONUS, HARGA & COUNTDOWN (LIGHT + DARK CARD) -->
+  <section id="paket" class="py-16 sm:py-24 bg-stone-50">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6">
+      <div class="text-center mb-10">
+        <p class="text-xs font-extrabold uppercase tracking-widest text-amber-700 mb-2">Memperkenalkan</p>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+          Ebook + Online Course versi Mini
+        </h2>
+        <p class="text-xl sm:text-2xl font-extrabold text-slate-950 mt-2">
+          STRATEGI JAGO NGOBROL
+        </p>
+        <p class="text-sm sm:text-base font-bold text-amber-700 tracking-wide uppercase mt-1">
+          MAHIR NGOBROL DIMANAPUN, DENGAN SIAPAPUN.
+        </p>
+
+        <!-- Mockup Gambar Produk E-Book -->
+        <div class="my-7 flex justify-center">
+          <img
+            src="assets/ebook-cover.webp?v=3"
+            alt="Cover Ebook Strategi Jago Ngobrol — Kael Sahlawani"
+            loading="lazy"
+            onerror="handleImgError(this, 'assets/ebook-cover.webp')"
+            class="w-56 sm:w-64 h-auto rounded-2xl shadow-xl border border-stone-200 bg-white p-2"
+          />
+        </div>
+
+        <p class="text-slate-600 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
+          Kamu akan mendapatkan Ebook berisi 200 halaman lebih dan 15 Video secara praktis to the point, agar kamu bisa pratekan dan merasakan hasilnya dengan cepat.
+        </p>
+      </div>
+
+      <!-- Bonus -->
+      <div class="bg-white border border-stone-200 rounded-3xl p-6 sm:p-8 shadow-sm mb-8">
+        <p class="text-xs font-extrabold uppercase tracking-wider text-emerald-700 mb-1">
+          Kabar baiknya jika kamu membeli HARI INI
+        </p>
+        <h3 class="text-xl font-extrabold text-slate-900 mb-4">
+          Kamu akan mendapatkan BONUS SPESIAL
+        </h3>
+        <ul class="space-y-3 text-sm sm:text-base text-slate-800">
+          <li class="flex items-start justify-between gap-4 border-b border-stone-100 pb-3">
+            <span><strong>Bonus:</strong> Template 10 chat intro berkenalan dalam situasi apapun (ditempat gym, mall, seminar, kampus, dijalan dll)</span>
+            <span class="text-xs font-bold text-slate-500 shrink-0">Rp 50.000</span>
+          </li>
+          <li class="flex items-start justify-between gap-4 border-b border-stone-100 pb-3">
+            <span>Template 10 pertanyaan rahasia yang bikin orang lain terbuka dan berkesan</span>
+            <span class="text-xs font-bold text-slate-500 shrink-0">Rp 50.000</span>
+          </li>
+          <li class="flex items-start justify-between gap-4">
+            <span>Komunitas grup saling berlatih dan sesekali kopdar online or offline</span>
+            <span class="text-xs font-bold text-slate-500 shrink-0">Rp 500.000</span>
+          </li>
+        </ul>
+        <div class="mt-5 pt-4 border-t border-stone-200 flex items-center justify-between text-sm sm:text-base font-extrabold text-slate-900">
+          <span>Total nilai bonus yang kamu dapatkan</span>
+          <span class="text-emerald-700">Rp 600.000</span>
+        </div>
+      </div>
+
+      <!-- Harga & CTA (DARK) -->
+      <div class="bg-slate-950 text-white border border-slate-800 rounded-3xl p-6 sm:p-10 text-center shadow-xl">
+        <p class="text-slate-300 text-sm sm:text-base mb-3">
+          Lalu berapakah harga yang harus saya investasikan untuk memesan produk online course strategi jago ngobrol ini?
+        </p>
+
+        <p class="text-slate-400 line-through text-lg font-semibold">Rp 399.000</p>
+        <p class="text-amber-300 text-sm sm:text-base font-medium mt-1 inline-flex items-center justify-center gap-1.5 flex-wrap">
+          <span>Tenang, anggap saja kamu mentraktir saya 1 Pizza untuk saya</span>
+          <span role="img" aria-label="pizza" class="text-lg">&#127829;</span>
+        </p>
+        <p class="text-4xl sm:text-5xl font-extrabold text-amber-400 tracking-tight mt-2 mb-4">
+          RP 99.000
+        </p>
+
+        <p class="text-slate-300 text-xs sm:text-sm max-w-xl mx-auto mb-6">
+          Buruan pesan sekarang karna bonus hanya berlaku hari ini saja dan harga bisa sewaktu waktu berubah jadi naik! Klik tombol dibawah ini untuk pemesanan
+        </p>
+
+        <!-- Countdown -->
+        <p class="text-xs font-semibold uppercase tracking-wider text-amber-300 mb-3">
+          Bonus akan segera ditutup dan harga akan segera naik dalam...
+        </p>
+        <div class="grid grid-cols-4 gap-2 sm:gap-3 max-w-md mx-auto mb-7">
+          <div class="bg-slate-900 border border-slate-800 rounded-2xl py-3">
+            <span id="cd-days" class="block text-2xl sm:text-3xl font-extrabold text-white">00</span>
+            <span class="text-[11px] text-slate-400">Hari</span>
+          </div>
+          <div class="bg-slate-900 border border-slate-800 rounded-2xl py-3">
+            <span id="cd-hours" class="block text-2xl sm:text-3xl font-extrabold text-white">00</span>
+            <span class="text-[11px] text-slate-400">Jam</span>
+          </div>
+          <div class="bg-slate-900 border border-slate-800 rounded-2xl py-3">
+            <span id="cd-minutes" class="block text-2xl sm:text-3xl font-extrabold text-white">00</span>
+            <span class="text-[11px] text-slate-400">Menit</span>
+          </div>
+          <div class="bg-slate-900 border border-slate-800 rounded-2xl py-3">
+            <span id="cd-seconds" class="block text-2xl sm:text-3xl font-extrabold text-amber-400">00</span>
+            <span class="text-[11px] text-slate-400">Detik</span>
+          </div>
+        </div>
+
+        <div class="text-amber-400 text-xl mb-2" aria-hidden="true">&#11015;&#65039;</div>
+
+        <button
+          type="button"
+          onclick="triggerAddToCart('Final Pizza CTA')"
+          class="w-full sm:w-auto bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold text-base sm:text-lg px-9 py-4 rounded-2xl shadow-lg shadow-amber-400/25 transition cursor-pointer">
+          TRAKTIR SAYA PIZZA
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-slate-950 text-slate-400 border-t border-slate-800 py-8 text-center text-xs">
+    &copy; <span id="year"></span> Kael Sahlawani &mdash; Diamond System. Strategi Jago Ngobrol.
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const CHECKOUT_URL = 'https://diamondsystem.myscalev.com/strategi-jago-ngobrol';
+
+    function handleImgError(imgEl, expectedPath) {
+      if (imgEl.dataset.fallbackApplied) return;
+      imgEl.dataset.fallbackApplied = '1';
+      const box = document.createElement('div');
+      box.className = 'p-6 text-center text-xs text-amber-300 bg-slate-900/90 border-b border-slate-800';
+      box.textContent = `Gambar belum ditemukan di repo: ${expectedPath}. Upload file dengan nama persis ini ke folder assets/.`;
+      imgEl.replaceWith(box);
+    }
+
+    // Countdown evergreen 6 jam per pengunjung (reset otomatis di localStorage)
+    (function initCountdown() {
+      const key = 'sjn_countdown_deadline';
+      const durationMs = 6 * 60 * 60 * 1000;
+      let deadline = Number(localStorage.getItem(key) || 0);
+      if (!deadline || deadline <= Date.now()) {
+        deadline = Date.now() + durationMs;
+        localStorage.setItem(key, String(deadline));
+      }
+
+      const elDays = document.getElementById('cd-days');
+      const elHours = document.getElementById('cd-hours');
+      const elMinutes = document.getElementById('cd-minutes');
+      const elSeconds = document.getElementById('cd-seconds');
+      const pad = (n) => String(Math.max(0, n)).padStart(2, '0');
+
+      function tick() {
+        const diff = Math.max(0, deadline - Date.now());
+        if (diff === 0) {
+          deadline = Date.now() + durationMs;
+          localStorage.setItem(key, String(deadline));
+        }
+        const totalSec = Math.floor(diff / 1000);
+        elDays.textContent = pad(Math.floor(totalSec / 86400));
+        elHours.textContent = pad(Math.floor((totalSec % 86400) / 3600));
+        elMinutes.textContent = pad(Math.floor((totalSec % 3600) / 60));
+        elSeconds.textContent = pad(totalSec % 60);
+      }
+
+      tick();
+      setInterval(tick, 1000);
+    })();
+
+    function triggerAddToCart(sourceLabel) {
+      const eventId = 'atc_' + Date.now() + '_' + Math.random().toString(36).substring(2, 8);
+
+      if (typeof fbq === 'function') {
+        fbq('track', 'AddToCart', {
+          content_name: 'Strategi Jago Ngobrol (Ebook + Online Course versi Mini)',
+          content_category: 'Ebook + Online Course',
+          content_ids: ['strategi-jago-ngobrol-mini'],
+          content_type: 'product',
+          currency: 'IDR',
+          value: 99000,
+          source_cta: sourceLabel || 'CTA Button'
+        }, { eventID: eventId });
+      }
+
+      setTimeout(() => {
+        window.open(CHECKOUT_URL, '_blank', 'noopener,noreferrer');
+      }, 250);
+    }
+  </script>
+</body>
+</html>
